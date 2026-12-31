@@ -1,0 +1,6 @@
+VirtualEffectorPreset=1
+type=mic
+bypass=0
+pedal=gate,1,-50,200,0,0,0,0,0,0
+pedal=comp,1,0.4,8,0.75,0,0,0,0,0
+pedal=underwater,1,0.65,1,0,0,0,0,0,0

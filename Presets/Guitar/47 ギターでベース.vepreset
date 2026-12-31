@@ -1,0 +1,7 @@
+VirtualEffectorPreset=1
+type=guitar
+bypass=0
+pedal=comp,1,0.6,8,1,0,0,0,0,0
+pedal=pitch,1,-12,0,1,0,0,0,0,0
+pedal=ampbass,1,0.35,0.4,1.55,0,0,0,0,0
+pedal=cab412,1,0.35,2,1,0,0,0,0,0

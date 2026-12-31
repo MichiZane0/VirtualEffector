@@ -1,0 +1,9 @@
+VirtualEffectorPreset=1
+type=guitar
+bypass=0
+pedal=gate,1,-58,140,0,0,0,0,0,0
+pedal=amplead,1,0.5,0.5,1,0,0,0,0,0
+pedal=harmony,1,1,3,0.45,0,0,0,0,0
+pedal=cab,1,0.5,1,1,0,0,0,0,0
+pedal=delay,1,360,0.3,0.25,0,0,0,0,0
+pedal=reverb,1,2,0.2,0,0,0,0,0,0

@@ -1,0 +1,9 @@
+VirtualEffectorPreset=1
+type=mic
+bypass=0
+pedal=gate,1,-54,250,0,0,0,0,0,0
+pedal=popcut,1,0.6,150,0,0,0,0,0,0
+pedal=eq,1,4,-1,1,0,0,0,0,0
+pedal=comp,1,0.6,8,1,0,0,0,0,0
+pedal=deess,1,-36,6000,0,0,0,0,0,0
+pedal=tapesat,1,0.3,0.5,0.89,0,0,0,0,0

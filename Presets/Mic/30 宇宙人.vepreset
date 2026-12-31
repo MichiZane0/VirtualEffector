@@ -1,0 +1,8 @@
+VirtualEffectorPreset=1
+type=mic
+bypass=0
+pedal=gate,1,-48,150,0,0,0,0,0,0
+pedal=voicechanger,1,4,5,1,0,0,0,0,0
+pedal=ring,1,90,0.35,0,0,0,0,0,0
+pedal=flanger,1,0.4,0.7,0.5,0,0,0,0,0
+pedal=comp,1,0.4,8,1.45,0,0,0,0,0

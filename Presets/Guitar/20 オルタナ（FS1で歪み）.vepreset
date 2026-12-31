@@ -1,0 +1,11 @@
+VirtualEffectorPreset=1
+type=guitar
+bypass=0
+pedal=gate,1,-62,120,0,0,0,0,0,0
+pedal=dist,0,0.55,2800,0.32,1,0,0,0,0
+pedal=ampclean,1,0.35,0.55,1,0,0,0,0,0
+pedal=cab,1,0.55,1,1,0,0,0,0,0
+pedal=boost,1,8.3,0,0,0,0,0,0,0
+pedal=chorus,1,0.6,0.3,0,0,0,0,0,0
+pedal=room,1,0.7,0.2,0,0,0,0,0,0
+foot=0,0,0

@@ -1,0 +1,8 @@
+VirtualEffectorPreset=1
+type=guitar
+bypass=0
+pedal=gate,1,-58,120,0,0,0,0,0,0
+pedal=fuzz,1,0.6,1,0,0,0,0,0,0
+pedal=combo,1,0.4,0.5,0.8,0,0,0,0,0
+pedal=cab,1,0.5,1,1,0,0,0,0,0
+pedal=spring,1,1.5,0.2,0,0,0,0,0,0

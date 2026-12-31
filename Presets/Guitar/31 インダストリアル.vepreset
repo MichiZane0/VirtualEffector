@@ -1,0 +1,10 @@
+VirtualEffectorPreset=1
+type=guitar
+bypass=0
+pedal=gate,1,-50,50,0,0,0,0,0,0
+pedal=crush,1,9,9000,0.4,0,0,0,0,0
+pedal=modernamp,1,0.55,0.55,1.77,0,0,0,0,0
+pedal=cab412,1,0.55,1,1,0,0,0,0,0
+pedal=patterntrem,1,8,1,0.85,0,0,0,0,8
+pedal=gaterev,1,220,0.2,0,0,0,0,0,0
+bpm=120

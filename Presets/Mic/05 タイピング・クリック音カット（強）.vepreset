@@ -1,0 +1,7 @@
+VirtualEffectorPreset=1
+type=mic
+bypass=0
+pedal=voicecleaner,1,1,1,1,0,0,0,0,0
+pedal=expander,1,-46,3,150,0,0,0,0,0
+pedal=cut,1,100,10000,0,0,0,0,0,0
+pedal=comp,1,0.3,10,1.17,0,0,0,0,0

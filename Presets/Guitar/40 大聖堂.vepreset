@@ -1,0 +1,9 @@
+VirtualEffectorPreset=1
+type=guitar
+bypass=0
+pedal=swell,1,-46,400,0,0,0,0,0,0
+pedal=ampclean,1,0.25,0.45,1,0,0,0,0,0
+pedal=cab,1,0.5,1,1,0,0,0,0,0
+pedal=boost,1,16.72,0,0,0,0,0,0,0
+pedal=detune,1,8,0.4,0,0,0,0,0,0
+pedal=church,1,9,0.5,0,0,0,0,0,0
